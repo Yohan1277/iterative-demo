@@ -1,6 +1,6 @@
 ﻿def add(a, b):
     """Сложение двух чисел."""
-    raise NotImplementedError
+    return a + b
 
 
 def subtract(a, b):
