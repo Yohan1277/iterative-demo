@@ -5,4 +5,4 @@
 
 def subtract(a, b):
     """Вычитание двух чисел."""
-    raise NotImplementedError
+    return a - b
