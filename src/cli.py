@@ -26,8 +26,8 @@ def main() -> int:
         result = OPERATIONS[args.operation](args.a, args.b)
         print(f"Результат: {result}")
         return 0
-    except ZeroDivisionError as e:
-        print(f"Ошибка: {e}", file=sys.stderr)
+    except ZeroDivisionError:
+        print("Ошибка: деление на ноль невозможно.", file=sys.stderr)
         return 1
 
 
